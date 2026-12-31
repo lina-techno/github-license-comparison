@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OpenLicense & Git Hub Suite: Production-ready multilingual & themeable web architecture for Open Source licenses comparison and Git/GitHub version control mastery.">
+  <meta name="theme-color" content="#0284c7">
+  <title>OpenLicense & Git Hub Suite | Open Source Licenses & Version Control Architecture</title>
+  
+  <!-- Favicon / SVG Icon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230284c7'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
+  
+  <!-- External Pure CSS Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <!-- External Vanilla JavaScript Engine (deferred) -->
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. Header & Navigation Bar
+       ========================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-wrapper" aria-label="OpenLicense Suite Home">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <div>
+          <span class="brand-title" data-i18n="app_title">OpenLicense & Git Hub Suite</span>
+        </div>
+        <span class="brand-badge">v2.0</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+          <li><a href="#matrix" class="nav-link" data-i18n="nav_licenses">Licenses</a></li>
+          <li><a href="#matrix" class="nav-link" data-i18n="nav_matrix">Comparison Matrix</a></li>
+          <li><a href="#git-guide" class="nav-link" data-i18n="nav_git_guide">Git DevOps Guide</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Controls: Language Switcher & Theme Toggle -->
+      <div class="header-actions">
+        <!-- Language Switcher Select -->
+        <div class="lang-select-wrapper">
+          <span class="lang-icon-prefix" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </span>
+          <select id="language-switcher" class="lang-select" aria-label="Select Application Language" data-i18n-title="nav_language">
+            <option value="en">English (EN)</option>
+            <option value="fr">Français (FR)</option>
+            <option value="ar">العربية (AR - RTL)</option>
+            <option value="es">Español (ES)</option>
+            <option value="de">Deutsch (DE)</option>
+            <option value="it">Italiano (IT)</option>
+            <option value="ru">Русский (RU)</option>
+          </select>
+          <span class="lang-icon-suffix" aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </span>
+        </div>
+
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Toggle Theme" data-i18n-title="nav_theme">
+          <svg id="theme-icon" width="18" height="18" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       2. Main Content
+       ========================================================================= -->
+  <main id="home">
+    
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-content">
+        <div class="hero-pill">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          <span data-i18n="hero_badge">Production-Ready Architecture</span>
+        </div>
+        
+        <h1 class="hero-title">
+          <span data-i18n="hero_title_start">Master Open Source Licenses &</span>
+          <span class="gradient-text" data-i18n="hero_title_highlight">Git DevOps</span>
+          <span data-i18n="hero_title_end">Architecture</span>
+        </h1>
+        
+        <p class="hero-description" data-i18n="hero_description">
+          Without a license, default copyright laws apply. Choose the right open source license for your repository, understand public vs private trade-offs, and master the universe of .gitignore templates.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#matrix" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="3" y1="9" x2="21" y2="9"></line>
+              <line x1="9" y1="21" x2="9" y2="9"></line>
+            </svg>
+            <span data-i18n="hero_btn_matrix">Compare Licenses</span>
+          </a>
+          <a href="#git-guide" class="btn btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4 17 10 11 4 5"></polyline>
+              <line x1="12" y1="19" x2="20" y2="19"></line>
+            </svg>
+            <span data-i18n="hero_btn_git">Explore Git Guide</span>
+          </a>
+        </div>
+
+        <!-- Key Metrics Cards -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" data-i18n="stat_licenses_count">6+</div>
+            <div class="stat-label" data-i18n="stat_licenses_label">Standard Licenses Analyzed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-i18n="stat_languages_count">7</div>
+            <div class="stat-label" data-i18n="stat_languages_label">Native Languages Supported</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-i18n="stat_git_ready_count">100%</div>
+            <div class="stat-label" data-i18n="stat_git_ready_label">DevOps & CI/CD Compliant</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. Interactive License Matrix Section
+         ========================================================================= -->
+    <section class="section" id="matrix">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" data-i18n="matrix_title">Interactive License Matrix</h2>
+          <p class="section-subtitle" data-i18n="matrix_subtitle">Filter and compare permissions, conditions, and limitations across popular software licenses.</p>
+        </header>
+
+        <!-- Matrix Controls: Filters & Search Input -->
+        <div class="matrix-controls">
+          <div class="filters-group" role="tablist" aria-label="License Categories">
+            <button class="filter-btn active" data-filter="all" type="button" data-i18n="filter_all">All Licenses</button>
+            <button class="filter-btn" data-filter="permissive" type="button" data-i18n="filter_permissive">Permissive</button>
+            <button class="filter-btn" data-filter="copyleft" type="button" data-i18n="filter_copyleft">Copyleft</button>
+            <button class="filter-btn" data-filter="public" type="button" data-i18n="filter_public_domain">Public Domain</button>
+          </div>
+
+          <div class="search-input-wrapper">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </span>
+            <input type="text" id="search-input" class="search-input" placeholder="Search license (e.g., MIT, Apache, GPL)..." data-i18n-placeholder="search_placeholder" aria-label="Search licenses">
+          </div>
+        </div>
+
+        <!-- License Cards Grid -->
+        <div class="licenses-grid" id="licenses-container">
+          
+          <!-- Card 1: MIT -->
+          <article class="license-card" data-category="permissive">
+            <div>
+              <div class="license-card-header">
+                <h3 class="license-card-title" data-i18n="lic_mit_title">MIT License</h3>
+                <span class="license-badge badge-permissive" data-i18n="badge_permissive">Permissive</span>
+              </div>
+              <p class="license-card-desc" data-i18n="lic_mit_desc">
+                A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Unrestricted commercial reuse.
+              </p>
+              <div class="license-tags">
+                <span class="tag-item allowed">✓ <span data-i18n="tag_commercial">Commercial use</span></span>
+                <span class="tag-item allowed">✓ <span data-i18n="tag_distribution">Distribution</span></span>
+                <span class="tag-item allowed">✓ <span data-i18n="tag_modification">Modification</span></span>
+                <span class="tag-item prohibited">✕ <span data-i18n="tag_liability">No liability</span></span>
+                <span class="tag-item prohibited">✕ <span data-i18n="tag_warranty">No warranty</span></span>
+              </div>
+            </div>
+            <div class="license-card-footer">
+              <span class="spdx-id">MIT</span>
+              <button class="copy-btn" type="button" data-copy-text="MIT" data-i18n="btn_copy_badge">Copy SPDX ID</button>
+            </div>
+          </article>
+
+          <!-- Card 2: Apache 2.0 -->
+          <article class="license-card" data-category="permissive">
+            <div>
+              <div class="license-card-header">
+                <h3 class="license-card-title" data-i18n="lic_apache_title">Apache License 2.0</h3>
+                <span class="license-badge badge-permissive" data-i18n="badge_permissive">Permissive</span>
+              </div>
+              <p class="license-card-desc" data-i18n="lic_apache_desc">
+                A permissive license that also provides an express grant of patent rights from contributors to users, with trademark protection clauses.
+              </p>
+              <div class="license-tags">
+                <span class="tag-item allowed">✓ <span data-i18n="tag_commercial">Commercial use</span></span>
+                <span class="tag-item allowed">✓ <span data-i18n="tag_patent">Patent grant</span></span>
+                <span class="tag-item allowed">✓ <span data-i18n="tag_modification">Modification</span></span>
+                <span class="tag-item condition">ℹ <span data-i18n="tag_source_disclosure">Disclose source</span></span>
+                <span class="tag-item prohibited">✕ <span data-i18n="tag_liability">No liability</span></span>
+              </div>
+            </div>
+            <div class="license-card-footer">
+              <span class="spdx-id">Apache-2.0</span>
+              <button class="copy-btn" type="button" data-copy-text="Apache-2.0" data-i18n="btn_copy_badge">Copy SPDX ID</button>
+            </div>
+          </article>
+
+          <!-- Card 3: GPLv3 -->
+          <article class="license-card" data-category="copyleft">
+            <div>
+              <div class="license-card-header">
+                <h3 class="license-card-title" data-i18n="lic_gpl_title">GNU GPL v3.0</h3>
+                <span class="license-badge badge-copyleft" data-i18n="badge_copyleft">Strong Copyleft</span>
+              </div>
+              <p class="license-card-desc" data-i18n="lic_gpl_desc">
+                Permissions of this strong copyleft license are conditioned on making available complete source code of licensed works and modifications under GPLv3.
+              </p>
+              <div class="license-tags">
+                <span class="tag-item allowed">✓ <span data-i18n="tag_commercial">Commercial use</span></span>
+                <span class="tag-item allowed">✓ <span data-i18n="tag_patent">Patent grant</span></span>
+                <span class="tag-item condition">ℹ <span data-i18n="tag_source_disclosure">Disclose source</span></span>
+                <span class="tag-item condition">ℹ <span data-i18n="tag_same_license">Same license</span></span>
+              </div>
+            </div>
+            <div class="license-card-footer">
+              <span class="spdx-id">GPL-3.0-only</span>
+              <button class="copy-btn" type="button" data-copy-text="GPL-3.0-only" data-i18n="btn_copy_badge">Copy SPDX ID</button>
+            </div>
+          </article>
+
+          <!-- Card 4: BSD 3-Clause -->
+          <article class="license-card" data-category="permissive">
+            <div>
+              <div class="license-card-header">
+                <h3 class="license-card-title" data-i18n="lic_bsd_title">BSD 3-Clause License</h3>
+                <span class="license-badge badge-permissive" data-i18n="badge_permissive">Permissive</span>
+              </div>
+              <p class="license-card-desc" data-i18n="lic_bsd_desc">
+                A permissive license similar to the MIT License, but with a specific 3rd clause prohibiting endorsement using authors' names without permission.
+              </p>
+              <div class="license-tags">
+                <span class="tag-item allowed">✓ <span data-i18n="tag_commercial">Commercial use</span></span>
+                <span class="tag-item allowed">✓ <span data-i18n="tag_distribution">Distribution</span></span>
+                <span class="tag-item allowed">✓ <span data-i18n="tag_modification">Modification</span></span>
+                <span class="tag-item prohibited">✕ <span data-i18n="tag_liability">No liability</span></span>
+              </div>
+            </div>
+            <div class="license-card-footer">
+              <span class="spdx-id">BSD-3-Clause</span>
+              <button class="copy-btn" type="button" data-copy-text="BSD-3-Clause" data-i18n="btn_copy_badge">Copy SPDX ID</button>
+            </div>
+          </article>
+
+          <!-- Card 5: AGPLv3 -->
+          <article class="license-card" data-category="copyleft">
+            <div>
+              <div class="license-card-header">
+                <h3 class="license-card-title" data-i18n="lic_agpl_title">GNU Affero GPL v3.0</h3>
+                <span class="license-badge badge-copyleft" data-i18n="badge_copyleft">Strong Copyleft</span>
+              </div>
+              <p class="license-card-desc" data-i18n="lic_agpl_desc">
+                Extended copyleft license closing the SaaS/cloud loophole by requiring source code disclosure to users interacting with the software over a network.
+              </p>
+              <div class="license-tags">
+                <span class="tag-item allowed">✓ <span data-i18n="tag_commercial">Commercial use</span></span>
+                <span class="tag-item condition">ℹ <span data-i18n="tag_source_disclosure">Disclose source</span></span>
+                <span class="tag-item condition">ℹ <span data-i18n="tag_same_license">Same license</span></span>
+                <span class="tag-item allowed">✓ <span data-i18n="tag_patent">Patent grant</span></span>
+              </div>
+            </div>
+            <div class="license-card-footer">
+              <span class="spdx-id">AGPL-3.0-only</span>
+              <button class="copy-btn" type="button" data-copy-text="AGPL-3.0-only" data-i18n="btn_copy_badge">Copy SPDX ID</button>
+            </div>
+          </article>
+
+          <!-- Card 6: The Unlicense -->
+          <article class="license-card" data-category="public">
+            <div>
+              <div class="license-card-header">
+                <h3 class="license-card-title" data-i18n="lic_unlicense_title">The Unlicense</h3>
+                <span class="license-badge badge-public" data-i18n="badge_public_domain">Public Domain</span>
+              </div>
+              <p class="license-card-desc" data-i18n="lic_unlicense_desc">
+                A license with no conditions whatsoever which dedicates works to the public domain. Completely unrestricted for any personal or commercial use.
+              </p>
+              <div class="license-tags">
+                <span class="tag-item allowed">✓ <span data-i18n="tag_commercial">Commercial use</span></span>
+                <span class="tag-item allowed">✓ <span data-i18n="tag_distribution">Distribution</span></span>
+                <span class="tag-item allowed">✓ <span data-i18n="tag_modification">Modification</span></span>
+                <span class="tag-item prohibited">✕ <span data-i18n="tag_liability">No liability</span></span>
+              </div>
+            </div>
+            <div class="license-card-footer">
+              <span class="spdx-id">Unlicense</span>
+              <button class="copy-btn" type="button" data-copy-text="Unlicense" data-i18n="btn_copy_badge">Copy SPDX ID</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. DevOps Guide Section: Git & GitHub Mastery
+         ========================================================================= -->
+    <section class="section git-guide-section" id="git-guide">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" data-i18n="git_section_title">DevOps & Git Version Control Guide</h2>
+          <p class="section-subtitle" data-i18n="git_section_subtitle">Step-by-step repository initialization, public vs private repository comparison, and the complete .gitignore ecosystem.</p>
+        </header>
+
+        <div class="steps-stack">
+          
+          <!-- Step 1: Repository Creation & CLI Initialization -->
+          <article class="step-card">
+            <div class="step-card-header">
+              <span class="step-badge" data-i18n="git_step1_badge">Step 1</span>
+              <h3 class="step-title" data-i18n="git_step1_title">Repository Creation & Initialization</h3>
+            </div>
+            <p class="step-desc" data-i18n="git_step1_desc">
+              Execute standard CLI commands to initialize, stage, commit, rename branch, and link to GitHub/GitLab remote.
+            </p>
+
+            <div class="terminal-box">
+              <div class="terminal-header">
+                <div class="terminal-dots">
+                  <span class="terminal-dot dot-red"></span>
+                  <span class="terminal-dot dot-yellow"></span>
+                  <span class="terminal-dot dot-green"></span>
+                </div>
+                <button class="copy-btn" type="button" data-copy-target="git-init-script" data-i18n="git_copy_all">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Copy Command</span>
+                </button>
+              </div>
+              <div class="terminal-body" id="git-init-script">
+                <div class="cmd-line"><span class="cmd-prompt">$</span><span class="cmd-text">git init</span><span class="cmd-comment"># Initialise un nouveau dépôt local .git</span></div>
+                <div class="cmd-line"><span class="cmd-prompt">$</span><span class="cmd-text">git add .</span><span class="cmd-comment"># Indexe l'ensemble des fichiers dans la staging area</span></div>
+                <div class="cmd-line"><span class="cmd-prompt">$</span><span class="cmd-text">git commit -m "Initial commit: production architecture"</span><span class="cmd-comment"># Fixe le snapshot initial</span></div>
+                <div class="cmd-line"><span class="cmd-prompt">$</span><span class="cmd-text">git branch -M main</span><span class="cmd-comment"># Définit explicitement la branche principale 'main'</span></div>
+                <div class="cmd-line"><span class="cmd-prompt">$</span><span class="cmd-text">git remote add origin https://github.com/votre-compte/votre-depot.git</span><span class="cmd-comment"># Relie au dépôt distant</span></div>
+                <div class="cmd-line"><span class="cmd-prompt">$</span><span class="cmd-text">git push -u origin main</span><span class="cmd-comment"># Pousse vers 'main' et configure l'upstream tracking</span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Step 2: Public vs Private Comparison Matrix -->
+          <article class="step-card">
+            <div class="step-card-header">
+              <span class="step-badge" data-i18n="git_step2_badge">Step 2</span>
+              <h3 class="step-title" data-i18n="git_step2_title">Public vs Private Repository Matrix</h3>
+            </div>
+            <p class="step-desc" data-i18n="git_step2_desc">
+              Security, visibility, collaboration models, and CI/CD minutes quota evaluation for team governance.
+            </p>
+
+            <div class="table-responsive">
+              <table class="comparison-table">
+                <thead>
+                  <tr>
+                    <th>Dimension / Critère</th>
+                    <th>Dépôt Public (Open Source)</th>
+                    <th>Dépôt Privé (Propriétaire / Confidentiel)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Visibilité & Indexation</strong></td>
+                    <td>Visible par tous les internautes, indexé sur Google et le moteur de recherche GitHub.</td>
+                    <td>Invisible au public. Strictement réservé aux membres autorisés et audité en interne.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Sécurité & Secrets</strong></td>
+                    <td>Risque élevé en cas de fuite de clés API ou secrets dans l'historique de commits.</td>
+                    <td>Protection des secrets confidentiels, politiques de conformité ISO/SOC2 et audits stricts.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Collaboration & Modèle</strong></td>
+                    <td>Modèle Fork & Pull Request ouvert à la communauté mondiale. Étoiles et visibilité RH.</td>
+                    <td>Gestion des accès basée sur les rôles (RBAC/IAM), branches protégées et revues d'équipe.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>CI/CD & Quotas GitHub Actions</strong></td>
+                    <td>Minutes GitHub Actions 100% <strong>gratuites et illimitées</strong> sur les runners standards.</td>
+                    <td>Quotas mensuels plafonnés (ex. 2 000 min/mois en compte gratuit), puis facturation à l'usage.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Cas d'usage Recommandés</strong></td>
+                    <td>Bibliothèques open source, frameworks, documentations publiques, vitrines techniques.</td>
+                    <td>Code métier propriétaire, SaaS internes, microservices critiques, R&D confidentielle.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Step 3: .gitignore Universe & Templates -->
+          <article class="step-card">
+            <div class="step-card-header">
+              <span class="step-badge" data-i18n="git_step3_badge">Step 3</span>
+              <h3 class="step-title" data-i18n="git_step3_title">.gitignore Universe & Templates</h3>
+            </div>
+            <p class="step-desc" data-i18n="git_step3_desc">
+              From ActionScript and Ada to Node.js, Python, Rust, and Go, plus standard IDE and OS exclusion patterns.
+            </p>
+
+            <div class="gitignore-categories">
+              <!-- Category 1: Historical & Specialized -->
+              <div class="category-card">
+                <h4 class="category-title">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 14 14"></polyline>
+                  </svg>
+                  Historiques (ActionScript & Ada)
+                </h4>
+                <ul class="category-list">
+                  <li><strong>ActionScript:</strong> <code>bin-debug/</code>, <code>*.swf</code>, <code>*.swc</code>, <code>.actionScriptProperties</code></li>
+                  <li><strong>Ada:</strong> <code>*.ali</code>, <code>*.o</code>, <code>gnat/</code>, <code>b~*.ad[sb]</code></li>
+                </ul>
+              </div>
+
+              <!-- Category 2: Modern Ecosystems -->
+              <div class="category-card">
+                <h4 class="category-title">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                    <polyline points="2 17 12 22 22 17"></polyline>
+                    <polyline points="2 12 12 17 22 12"></polyline>
+                  </svg>
+                  Écosystèmes Modernes
+                </h4>
+                <ul class="category-list">
+                  <li><strong>Node.js / TS:</strong> <code>node_modules/</code>, <code>dist/</code>, <code>npm-debug.log</code></li>
+                  <li><strong>Python:</strong> <code>__pycache__/</code>, <code>*.pyc</code>, <code>.venv/</code>, <code>*.egg-info</code></li>
+                  <li><strong>Rust / Go:</strong> <code>target/</code>, <code>Cargo.lock</code>, <code>bin/</code>, <code>vendor/</code></li>
+                  <li><strong>C / C++:</strong> <code>*.o</code>, <code>*.obj</code>, <code>build/</code>, <code>CMakeCache.txt</code></li>
+                </ul>
+              </div>
+
+              <!-- Category 3: IDEs & OS -->
+              <div class="category-card">
+                <h4 class="category-title">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                  </svg>
+                  IDEs & Systèmes d'Exploitation
+                </h4>
+                <ul class="category-list">
+                  <li><strong>VSCode & JetBrains:</strong> <code>.vscode/*</code> (sauf extensions), <code>.idea/</code></li>
+                  <li><strong>macOS:</strong> <code>.DS_Store</code>, <code>.AppleDouble</code></li>
+                  <li><strong>Windows:</strong> <code>Thumbs.db</code>, <code>desktop.ini</code>, <code>$RECYCLE.BIN/</code></li>
+                  <li><strong>Environnement:</strong> <code>.env</code>, <code>.env.local</code>, <code>*.pem</code></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       5. Toast Feedback Element
+       ========================================================================= -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toast-message" data-i18n="copied_toast">Copied to clipboard!</span>
+  </div>
+
+  <!-- =========================================================================
+       6. Site Footer
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-wrapper">
+            <div class="brand-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <span class="brand-title" data-i18n="app_title">OpenLicense & Git Hub Suite</span>
+          </div>
+          <p class="footer-desc" data-i18n="footer_desc">
+            Modern multilingual & themeable web architecture engineered with semantic HTML5, pure CSS3 variables, and vanilla ES6+ i18n logic.
+          </p>
+        </div>
+
+        <div class="footer-columns">
+          <div>
+            <h4 class="footer-col-title" data-i18n="footer_col_platform">Architecture</h4>
+            <ul class="footer-links">
+              <li><a href="#hero" class="footer-link" data-i18n="nav_home">Home</a></li>
+              <li><a href="#matrix" class="footer-link" data-i18n="nav_licenses">Licenses Matrix</a></li>
+              <li><a href="#git-guide" class="footer-link" data-i18n="nav_git_guide">Git DevOps Guide</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-col-title" data-i18n="footer_col_resources">Documentation</h4>
+            <ul class="footer-links">
+              <li><a href="https://choosealicense.com" target="_blank" rel="noopener noreferrer" class="footer-link">ChooseALicense</a></li>
+              <li><a href="https://spdx.org/licenses/" target="_blank" rel="noopener noreferrer" class="footer-link">SPDX License List</a></li>
+              <li><a href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer" class="footer-link">Git SCM Manual</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-col-title" data-i18n="footer_col_community">Ecosystem</h4>
+            <ul class="footer-links">
+              <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub Docs</a></li>
+              <li><a href="https://gitlab.com" target="_blank" rel="noopener noreferrer" class="footer-link">GitLab Flow</a></li>
+              <li><a href="https://bitbucket.org" target="_blank" rel="noopener noreferrer" class="footer-link">Bitbucket Cloud</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 OpenLicense & Git Hub Suite. <span data-i18n="footer_rights">All rights reserved. Open source under MIT License.</span></p>
+        <p>HTML5 • Vanilla CSS3 • ES6+ Native i18n • 7 Locales • LTR/RTL</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
